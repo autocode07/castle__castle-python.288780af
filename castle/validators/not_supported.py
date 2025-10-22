@@ -5,7 +5,5 @@ class ValidatorsNotSupported(object):
 
     @staticmethod
     def call(options, *args):
-        for key in args:
-            if key in options:
-                raise InvalidParametersError(
-                    "{key} is not supported".format(key=key))
+        """TODO: Implement this function"""
+        raise InvalidParametersError("Validators are not supported")

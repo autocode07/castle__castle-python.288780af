@@ -64,7 +64,8 @@ class Configuration(object):
 
     @url_prefix.setter
     def url_prefix(self, value):
-        self.__url_prefix = value
+        """TODO: Implement this function"""
+        pass
 
     @property
     def whitelisted(self):
