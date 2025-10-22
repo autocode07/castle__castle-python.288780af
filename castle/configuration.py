@@ -102,10 +102,7 @@ class Configuration(object):
 
     @failover_strategy.setter
     def failover_strategy(self, value):
-        if value in FAILOVER_STRATEGIES:
-            self.__failover_strategy = value
-        else:
-            raise FailoverStrategyValueError
+        pass
 
 
 # pylint: disable=invalid-name
