@@ -48,7 +48,8 @@ class Configuration(object):
 
     @host.setter
     def host(self, value):
-        self.__host = value
+        """TODO: Implement this function"""
+        pass
 
     @property
     def port(self):
